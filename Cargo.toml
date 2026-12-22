@@ -1,6 +1,7 @@
 [package]
 name = "piifence"
 version = "0.1.0"
+license-file = "LICENSE"
 edition = "2021"
 default-run = "piifence"
 description = "Keeps secrets out of what Claude Code sends to the model provider: SporeLabs Scrub (candle, Accelerate) + gitleaks + key rules + guards"

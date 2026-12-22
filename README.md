@@ -312,4 +312,6 @@ PIIF_MODEL_DIR=/tmp/piifence-model scripts/check.sh    # every check, including 
 
 ## 📄 License
 
-There is no license yet. The code is all rights reserved until one is added.
+MITNC-1.0. See [`LICENSE`](LICENSE).
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
